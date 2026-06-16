@@ -1,0 +1,35 @@
+{
+  "topic": "Почему баня была первым бизнесом в крепостной России",
+  "slug": "banya-kak-pervyy-biznes",
+  "mood": "ностальгическое, историческое, драматичное",
+  "prompts": [
+    {
+      "variant": 1,
+      "description": "Общий план / атмосфера — старая крепостная баня в деревенской зиме",
+      "prompt_en": "A rustic Russian wooden bathhouse (banya) in a 19th-century serf village during winter twilight, thin smoke rising from the chimney, snow-covered log walls, a few peasants in traditional clothing walking toward the entrance with birch veniks in hands, muddy path, bare trees in background, cold blue-gray sky contrasting with warm amber light from the doorway, cinematic composition, photorealistic, dramatic atmosphere, no text, no watermarks, historical accuracy",
+      "style": "cinematic, photorealistic, historical drama",
+      "recommended_tool": "Midjourney"
+    },
+    {
+      "variant": 2,
+      "description": "Деталь / крупный план — медные монеты как символ первого бизнеса",
+      "prompt_en": "Macro close-up of weathered copper Russian kopeck coins from the 19th century resting on a rough wooden windowsill inside a dimly lit traditional banya, warm soft golden candlelight illuminating the metal texture, deep shadows, rustic wood grain visible, steam faintly rising in the background, photorealistic macro photography, highly detailed textures, cinematic lighting, no text, no modern objects, historical mood",
+      "style": "photorealistic macro, cinematic lighting",
+      "recommended_tool": "Leonardo.ai"
+    },
+    {
+      "variant": 3,
+      "description": "Действие / человек в кадре — крепостной банщик принимает плату",
+      "prompt_en": "Inside a smoky 19th-century Russian banya, a serf bathhouse attendant (bannik) in simple rough linen clothes extends his calloused hand to receive a few copper coins from a peasant woman wrapped in a shawl, wooden interior with carved benches, buckets and birch veniks on the walls, warm firelight from the stove casting long dramatic shadows, steam filling the air, nostalgic and somber mood, photorealistic, cinematic, no text, no watermarks, historically accurate costumes",
+      "style": "cinematic, photorealistic, historical drama",
+      "recommended_tool": "Bing Image Creator"
+    }
+  ],
+  "negative_prompt": "cartoon, anime, drawing, ugly, deformed, blurry, low quality, text, watermark, logo, modern clothing, modern buildings, electric light, bright saturated colors, plastic, oversaturated, 3d render, illustration, sketch",
+  "tips": [
+    "Для Midjourney добавьте --ar 16:9 --v 6 в конце промпта для кинематографичного соотношения сторон.",
+    "Для Leonardo.ai выберите preset PhotoReal для максимального фотореализма деталей.",
+    "Для Bing Image Creator пишите промпт целиком на английском — результат будет точнее исторических деталей.",
+    "Если нейросеть не понимает 'serf village', замените на '19th century rural Russia' — это более распространённый дескриптор."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "topic": "Почему в бане нельзя кричать «Горячо!» — и другие табу, которые нарушают только чужаки",
+  "topic_slug": "banya-taboo-why-you-cant-yell-hot",
+  "mood": "атмосферное, интригующее, кинематографичное",
+  "prompts": [
+    {
+      "variant": 1,
+      "description": "Крупный план сурового парильщика в полумраке бани. Его лицо полностью скрыто за паром и тенями, видны только пронзительные глаза и капли пота на седой бороде. Вокруг — клубы густого пара, мерцающий свет от печи. Ощущение запретной тайны и древнего ритуала.",
+      "prompt_en": "Extreme close-up portrait of an elderly Russian banya attendant inside a traditional wooden steam bath, his face half-hidden by thick swirling steam, only piercing eyes visible, sweat droplets on a grey beard, warm amber light from a burning stove behind him, heavy volumetric fog, cinematic lighting, photorealistic, dark and mysterious atmosphere, shallow depth of field, 35mm lens, film grain",
+      "style": "cinematic portrait, photorealistic, volumetric lighting",
+      "recommended_tool": "Midjourney"
+    },
+    {
+      "variant": 2,
+      "description": "Широкий план интерьера традиционной русской бани. В центре — фигура незнакомца, который резко открывает дверь, нарушая тишину. Остальные банщики сидят неподвижно на полках в полумраке, их силуэты едва различимы в пару. Контраст между ярким светом из дверного проёма и тёмным залом.",
+      "prompt_en": "Wide interior shot of a traditional Russian banya, wooden benches and walls, a stranger silhouette bursting through the door with bright backlit light, while other bathers sit motionless in deep shadow and steam, heavy cinematic fog, warm firelight from the stone stove, dramatic chiaroscuro lighting, photorealistic, tense and mysterious mood, anamorphic lens flare, 24mm lens",
+      "style": "cinematic wide shot, photorealistic, dramatic chiaroscuro",
+      "recommended_tool": "Leonardo.ai"
+    },
+    {
+      "variant": 3,
+      "description": "Детальный атмосферный кадр: руки с закрытыми глазами в клубах пара, веник из берёзовых веток на переднем плане слегка размыт. Тёплый золотистый свет проникает сквозь пар, создавая ощущение покоя и сосредоточенности. Символ тишины и внутренней дисциплины бани.",
+      "prompt_en": "Atmospheric close-up of a person meditating with closed eyes inside a Russian steam bath, hands resting on knees, a birch venik slightly out of focus in the foreground, thick golden steam swirling around, soft warm light rays cutting through the haze, cinematic bokeh, photorealistic, serene and contemplative mood, macro lens, subtle film grain",
+      "style": "cinematic macro, photorealistic, soft golden lighting",
+      "recommended_tool": "Bing Image Creator"
+    }
+  ],
+  "negative_prompt": "cartoon, anime, drawing, illustration, ugly, deformed, blurry, low quality, oversaturated, watermark, text, signature, logo, oversharpened, plastic skin, extra limbs",
+  "tips": [
+    "Для Midjourney добавьте --ar 16:9 к варианту 1, чтобы получить кинематографичное соотношение сторон.",
+    "Для Leonardo.ai используйте модель 'Leonardo Kino XL' для максимальной кинематографичности во варианте 2.",
+    "Bing Image Creator лучше всего справляется с мягким светом и деталями — вариант 3 будет наиболее стабильным.",
+    "Если нужно усилить атмосферу 'табу', попросите генератор добавить больше теней и скрыть лица персонажей.",
+    "Все три промпта содержат photorealistic и cinematic lighting — это базовые токены для избежания 'мультяшности'."
+  ]
+}

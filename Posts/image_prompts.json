@@ -1,0 +1,17 @@
+{
+  "post_slug": "banya-honey",
+  "prompts": [
+    {
+      "service": "bing",
+      "prompt": "A warm and cozy Russian banya interior with wooden walls and soft golden light. Steam rises gently in the air. In the foreground, a wooden table holds a clay bowl of golden honey, a wooden spoon, fresh birch leaves, and a linen towel. A woman with a content expression applies a honey mask on her face, relaxed and peaceful. Natural textures, warm earthy tones, soft focus background, photorealistic, no text, no watermarks, cinematic lighting."
+    },
+    {
+      "service": "midjourney",
+      "prompt": "Cozy Russian banya interior, warm wooden walls, soft steam, golden honey in a rustic bowl, fresh birch branches, honey face mask, relaxed atmosphere, natural light, earthy tones, photorealistic, no text --ar 16:9 --v 6"
+    },
+    {
+      "service": "kandinsky",
+      "prompt": "Русская баня, тёплый деревянный интерьер, пар, мёд в глиняном горшке, берёзовые веники, уют, натуральность, золотистый свет, без текста"
+    }
+  ]
+}

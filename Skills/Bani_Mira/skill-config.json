@@ -1,0 +1,84 @@
+{
+  "skill_name": "Bani_Mira",
+  "description": "Генерация контента о русской банной культуре: посты, гиды, описания процедур.",
+  "paths": {
+    "posts": "C:/Users/Dmitry/Bani_mira/Posts",
+    "skills": "C:/Users/Dmitry/Bani_mira/Skills/Bani_Mira",
+    "docs": "C:/Users/Dmitry/Bani_mira/Skills/Bani_Mira/docs",
+    "agents": "C:/Users/Dmitry/Bani_mira/.claude/agents"
+  },
+  "naming_convention": {
+    "file_pattern": "{year}-{month}-{day}-{topic}-{type}.{ext}",
+    "example": "2026-05-28-russian-banya-post.md"
+  },
+  "content_types": [
+    {
+      "type": "post",
+      "folder": "C:/Users/Dmitry/Bani_mira/Posts",
+      "formats": ["md", "json"],
+      "platforms": ["blog", "telegram", "vk"]
+    },
+    {
+      "type": "skill",
+      "folder": "C:/Users/Dmitry/Bani_mira/Skills/Bani_Mira",
+      "formats": ["md", "json"]
+    },
+    {
+      "type": "reference",
+      "folder": "C:/Users/Dmitry/Bani_mira/Skills/Bani_Mira/docs",
+      "formats": ["md"]
+    }
+  ],
+  "default_settings": {
+    "language": "ru",
+    "tone": "informative",
+    "include_hashtags": true,
+    "include_cyrillic_slug": true
+  },
+  "agents": [
+    {
+      "name": "topic_researcher",
+      "script": "C:/Users/Dmitry/Bani_mira/.claude/agents/topic_researcher.py",
+      "description": "Ищет свежие темы для постов из базы, исключая уже опубликованные. Может фильтровать по категориям.",
+      "usage": "python topic_researcher.py [--category culture|health|building|rituals] [--count N] [--save] [--all]"
+    },
+    {
+      "name": "image_prompt_writer",
+      "script": "C:/Users/Dmitry/Bani_mira/.claude/agents/image-prompt-writer.md",
+      "description": "Генерирует 3 варианта промптов для ИИ-генерации изображений к посту.",
+      "usage": "Запускается как Agent tool с описанием задачи"
+    },
+    {
+      "name": "topic_creator",
+      "script": "C:/Users/Dmitry/Bani_mira/.claude/agents/topic-creator.md",
+      "description": "Придумывает креативные, цепляющие темы для постов с хуками и категориями.",
+      "usage": "Запускается как Agent tool с описанием задачи"
+    },
+    {
+      "name": "post_orchestrator",
+      "script": "C:/Users/Dmitry/Bani_mira/.claude/agents/post-orchestrator.md",
+      "description": "Оркестратор workflow: предлагает темы, согласовывает выбор с пользователем, генерирует пост.",
+      "usage": "Запускается как Agent tool при запросе 'создай пост'"
+    }
+  ],
+  "workflow": {
+    "step_1": "Запустить post_orchestrator (или topic_researcher / topic_creator) для выбора темы",
+    "step_2": "Согласовать тему с пользователем через AskUserQuestion",
+    "step_3": "Запустить image_prompt_writer для генерации промптов картинки",
+    "step_4": "Создать JSON-пост с platforms.telegram",
+    "step_5": "Положить картинку в Posts/ (опционально)",
+    "step_6": "Запустить scripts/post_to_telegram.py для публикации"
+  },
+  "templates": {
+    "post_structure": [
+      "heading",
+      "body",
+      "image_prompt"
+    ],
+    "telegram_structure": [
+      "heading",
+      "body",
+      "cta"
+    ]
+  }
+}

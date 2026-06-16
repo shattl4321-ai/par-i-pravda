@@ -1,0 +1,14 @@
+[skill]
+name = "hello-skill"
+display_name = "Привет и Погода"
+description = "Простой скилл, который умеет здороваться и показывать погоду. Демонстрация структуры настоящего Claude Code skill."
+
+[commands]
+hello = { description = "Поприветствовать пользователя" }
+
+[[tools]]
+name = "get_weather"
+description = "Возвращает текущую погоду для заданного города"
+parameters = [
+    { name = "city", type = "string", required = true, description = "Название города" }
+]

@@ -1,0 +1,71 @@
+# =========================================
+# Пар и Правда — .gitignore
+# =========================================
+
+# ---- Секреты и токены (НИКОГДА не коммитить) ----
+# Токен Telegram-бота, chat_id канала, Hugging Face токен
+scripts/config.json
+.env
+.env.local
+*.env
+secrets.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Виртуальные окружения ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- IDE / редакторы ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---- Локальные настройки Claude Code ----
+.claude/settings.local.json
+
+# ---- Логи и временные файлы ----
+*.log
+logs/
+*.tmp
+*.bak
+*.swp
+
+# ---- Операционная система ----
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---- Артефакты тестов и экспериментов ----
+test_*.png
+test_*.jpg
+test_*.json
+!Posts/*.json
+!Posts/*.png
+!Posts/*.jpg
+
+# ---- Локальные скрипты (не для репо) ----
+scratch/
+experiments/
+playground/

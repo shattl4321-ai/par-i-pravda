@@ -1,0 +1,25 @@
+{
+  "post_slug": "drevnerusskaya-banya-bez-dymokhoda",
+  "post_title": "Почему древнерусская баня не имела дымохода",
+  "generated_at": "2026-06-01",
+  "prompts": [
+    {
+      "variant": 1,
+      "engine": "Bing Image Creator",
+      "description": "Интерьер древней чёрной бани",
+      "prompt": "Photorealistic cinematic interior of an ancient Russian black banya (smoke banya) from the 10th century, thick pine log walls, no chimney, smoke gently layered near the ceiling, warm firelight from an open hearth, hot stones glowing with steam rising, atmospheric haze, volumetric lighting, earthy warm tones, historical reconstruction, no people, no text, no watermarks, no signatures, 8k, documentary photography style."
+    },
+    {
+      "variant": 2,
+      "engine": "Bing Image Creator",
+      "description": "Сравнение древней и современной бани",
+      "prompt": "Realistic split-screen architectural comparison: left half shows an ancient Russian black banya made of rough logs, smoke inside, small windows, no chimney, dim firelight, rustic medieval atmosphere; right half shows a modern Russian white banya with clean wooden benches, a closed metal stove with a chimney pipe, bright electric lights and clear steam; symmetrical composition, highly detailed, realistic 3D render style, no text, no watermarks, no labels, architectural visualization."
+    },
+    {
+      "variant": 3,
+      "engine": "Bing Image Creator",
+      "description": "Архитектурный разрез чёрной бани",
+      "prompt": "Detailed architectural cutaway illustration of a traditional Russian black banya without a chimney, wooden log walls, thatched or plank roof, interior visible with an open hearth, subtle translucent smoke circulating inside and slowly escaping through gaps in the ceiling and walls, technical blueprint style combined with realistic textures, educational diagram aesthetic, warm lighting, historical accuracy, no text, no watermarks, no annotations, clean orthographic side view, 3D render."
+    }
+  ]
+}

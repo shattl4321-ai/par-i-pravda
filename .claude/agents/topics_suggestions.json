@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-06-01T22:05:02.097660",
+  "count": 5,
+  "suggestions": [
+    {
+      "slug": "banya-sunday",
+      "title": "Банный день: почему в России парились по субботам",
+      "category": "culture"
+    },
+    {
+      "slug": "banya-healer",
+      "title": "Банщик как знахарь: лечение травами и паром",
+      "category": "culture"
+    },
+    {
+      "slug": "banya-door",
+      "title": "Банная дверь: стекло или дерево",
+      "category": "building"
+    },
+    {
+      "slug": "banya-immunity",
+      "title": "Баня и иммунитет: закаляемся по-русски",
+      "category": "health"
+    },
+    {
+      "slug": "banya-rest",
+      "title": "Сколько отдыхать между заходами в парную",
+      "category": "rituals"
+    }
+  ]
+}

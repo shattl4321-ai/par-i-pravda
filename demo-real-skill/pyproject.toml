@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claude-hello-skill"
+version = "0.1.0"
+description = "Демо-скилл для Claude Code: приветствие и погода"
+requires-python = ">=3.10"
+dependencies = [
+    "claude-skill-sdk>=0.1.0",
+]
+
+[project.entry-points."claude.skills"]
+hello = "hello_skill:register"
